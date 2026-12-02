@@ -1,28 +1,22 @@
 
-// class bluePrint{
-//     constructor(name, classs, mobile){
-//         this.name=name;
-//         this.classs=classs;
-//         this.mobile=mobile;
-        
-//         }
-// }
 
-// class studentInfo extends bluePrint {
-//     constructor(name, classs, mobile, rollNo) {
-//         super(name, classs, mobile);
-//         this.roll_No = rollNo;
-//     }
-// }
+class Student {
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
 
-// class teacherInfo extends bluePrint{
-//     constructor(name, classs, mobile, emailId, subject){
-//         super(name, classs, mobile);
-//         this.emailId=emailId;   
-//         this.subject=subject;
+    showDetails() {
+        console.log(this.name);
+        console.log(this.age);
+    }
+}
 
-//     }
-// }
+const student1 = new Student("Krish", 24);
+const student2 = new Student("Rahul", 25);
+
+student1.showDetails();
+student2.showDetails();
 
 
 

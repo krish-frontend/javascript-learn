@@ -645,17 +645,17 @@
 
 
 
-// 🌟Question 33 ?
+// // 🌟Question 33 ?
 
-const user = {
-    name:"rahul"
-};
+// const user = {
+//     name:"rahul"
+// };
 
-function showRole(role){
-    console.log(this.name+"is a"+role);
-}
+// function showRole(role){
+//     console.log(this.name+"is a"+role);
+// }
 
-const result = showRole.bind(user,"developer");
+// const result = showRole.bind(user,"developer");
 
-result();
-result();
+// result();
+// result();
