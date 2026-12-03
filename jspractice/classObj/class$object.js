@@ -1,24 +1,40 @@
 
+//practice of class and object in js
+// class Student {
+//     constructor(name, age) {
+//         this.name = name;
+//         this.age = age;
+//     }
 
-class Student {
-    constructor(name, age) {
+//     showDetails() {
+//         console.log(this.name);
+//         console.log(this.age);
+//     }
+// }
+
+// const student1 = new Student("Krish", 24);
+// const student2 = new Student("Rahul", 25);
+
+// student1.showDetails();
+// student2.showDetails();
+
+
+
+//2. practice of class and object in js
+class Employee {
+    constructor(name, salary) {
         this.name = name;
-        this.age = age;
+        this.salary = salary;
     }
 
-    showDetails() {
-        console.log(this.name);
-        console.log(this.age);
+    showSalary() {
+        console.log(this.name + " earns " + this.salary);
     }
 }
 
-const student1 = new Student("Krish", 24);
-const student2 = new Student("Rahul", 25);
+const emp1 = new Employee("Aman", 30000);
 
-student1.showDetails();
-student2.showDetails();
-
-
+emp1.showSalary();
 
 
 
