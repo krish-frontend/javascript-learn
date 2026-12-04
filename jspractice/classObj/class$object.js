@@ -21,21 +21,40 @@
 
 
 //2. practice of class and object in js
-class Employee {
-    constructor(name, salary) {
-        this.name = name;
-        this.salary = salary;
-    }
+// class Employee {
+//     constructor(name, salary) {
+//         this.name = name;
+//         this.salary = salary;
+//     }
 
-    showSalary() {
-        console.log(this.name + " earns " + this.salary);
+//     showSalary() {
+//         console.log(this.name + " earns " + this.salary);
+//     }
+// }
+
+// const emp1 = new Employee("Aman", 30000);
+
+// emp1.showSalary();
+
+
+//3. 
+
+class Animal {
+    eat() {
+        console.log("Animal is eating");
     }
 }
 
-const emp1 = new Employee("Aman", 30000);
+class Dog extends Animal {
+    bark() {
+        console.log("Dog is barking");
+    }
+}
 
-emp1.showSalary();
+const dog = new Dog();
 
+dog.eat();
+dog.bark();
 
 
 
