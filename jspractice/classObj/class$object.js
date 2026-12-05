@@ -21,6 +21,7 @@
 
 
 //2. practice of class and object in js
+
 // class Employee {
 //     constructor(name, salary) {
 //         this.name = name;
@@ -39,25 +40,48 @@
 
 //3. 
 
+// class Animal {
+//     eat() {
+//         console.log("Animal is eating");
+//     }
+// }
+
+// class Dog extends Animal {
+//     bark() {
+//         console.log("Dog is barking");
+//     }
+// }
+
+// const dog = new Dog();
+
+// dog.eat();
+// dog.bark();
+
+
+
+//4. 
+
 class Animal {
-    eat() {
-        console.log("Animal is eating");
+    constructor(name) {
+        this.name = name;
     }
 }
 
 class Dog extends Animal {
-    bark() {
-        console.log("Dog is barking");
+    constructor(name, breed) {
+        super(name);
+        this.breed = breed;
+    }
+
+    showDetails() {
+        console.log(this.name, this.breed);
     }
 }
 
-const dog = new Dog();
+const dog = new Dog("Tommy", "Labrador");
 
-dog.eat();
-dog.bark();
+dog.showDetails();
 
-
-
-
+//super(name) calls the parent class constructor and initializes the inherited name property.
 
 
