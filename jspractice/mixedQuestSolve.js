@@ -659,3 +659,15 @@
 
 // result();
 // result();
+
+
+const person = {
+    name: "Krish"
+};
+
+function introduce(city, profession) {
+    console.log(this.name + " from " + city);
+    console.log("Profession: " + profession);
+}
+
+introduce.apply(person, ["Delhi", "Frontend Developer"]);
